@@ -1,3 +1,4 @@
-print("Salam 3likom")
-print("Ana net3alem programmation")
-print("Marhba bik f AYADI PRO")
+print("Marhba bik f AYADI PRO!")
+print("Ana net3alem Python.")
+print("Version 2")
+print("Git khadam!")
